@@ -5,3 +5,11 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: "Kategorier endast för inloggade användare"
+  heading_text: "Det här området är bara för medlemmar"
+  subheading_text: "Skapa ett konto för att se innehållet"
+  signup_cta_label: "Registrera"
+  login_cta_label: "Har du redan ett konto? Logga in"
+  group_subheading_text: "Du måste vara medlem i en grupp för att se innehållet"
+  group_cta_label: "Visa grupp"
